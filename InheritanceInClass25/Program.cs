@@ -18,12 +18,12 @@ Console.WriteLine("Employee as a teacher " + e1.CalculateSalary());
 e1 = new Secretary("Kurt", "Street", 5000);
 Console.WriteLine("Employee as a secretary " + e1.CalculateSalary());
 
-Employee e2 = new Employee("Jette", "Gade 45");
+//Employee e2 = new Employee("Jette", "Gade 45");
 
 List<Employee> _allEmployees = new List<Employee>();
 _allEmployees.Add(s1);
 _allEmployees.Add(t1);
-_allEmployees.Add(e2);
+//_allEmployees.Add(e2);
 Console.WriteLine("Liste af employees");
 foreach(Employee e in _allEmployees)
 {
